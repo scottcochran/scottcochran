@@ -60,21 +60,23 @@ These are click-navigable posters of Lean and TLA proofs. They adapt to light an
 <td width="50%" valign="top">
 <div align="justify">
 
-- **[riemann-diagrams](https://scottcochran.github.io/riemann-diagrams/)**: twenty posters of the theorem
+- **[riemann-diagrams](https://scottcochran.github.io/riemann-diagrams/)**: twenty-two posters of the theorem
 dependency graph of Alpöge's Lean proof of the Riemann Hypothesis. They show the proof [chapter by chapter](https://scottcochran.github.io/riemann-diagrams/diagrams/R2-chapters-2026.11.23.svg), [single
-chains](https://scottcochran.github.io/riemann-diagrams/diagrams/T2-trace-landau-2026.11.23.svg) of [reductions](https://scottcochran.github.io/riemann-diagrams/diagrams/T1-trace-deepest-2026.11.23.svg), its [definitions](https://scottcochran.github.io/riemann-diagrams/diagrams/R1-main-theorems-2026.11.23.svg), its [literature](https://scottcochran.github.io/riemann-diagrams/diagrams/F4-literature-2026.11.23.svg), and [what's "new"](https://scottcochran.github.io/riemann-diagrams/diagrams/F2-new-2026.11.23.svg).
+chains](https://scottcochran.github.io/riemann-diagrams/diagrams/T2-trace-landau-2026.11.23.svg) of [reductions](https://scottcochran.github.io/riemann-diagrams/diagrams/T1-trace-deepest-2026.11.23.svg), its [definitions](https://scottcochran.github.io/riemann-diagrams/diagrams/R1-main-theorems-2026.11.23.svg), its [literature](https://scottcochran.github.io/riemann-diagrams/diagrams/F4-literature-2026.11.23.svg), [what's "new"](https://scottcochran.github.io/riemann-diagrams/diagrams/F2-new-2026.11.23.svg), and [how the proof is written](https://scottcochran.github.io/riemann-diagrams/diagrams/F11-tactics-2026.11.23.svg), tactic by tactic.
 
-- **[riemann-masullo-diagrams](https://scottcochran.github.io/riemann-masullo-diagrams/)**: posters of the
+- **[riemann-masullo-diagrams](https://scottcochran.github.io/riemann-masullo-diagrams/)**: forty-eight posters of the
 riemann-masullo Lean formalisation of A. M. Masullo's *The Music of the Primes*. They show what in it rests on
 the [steps no one knows how to repair](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/M2-no-repair-2026.11.25.svg): the [cone of each open step](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/M2-no-repair-2026.11.25.svg), the [paper by depth below its target theorems](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/M3-depth-2026.11.25.svg),
-and the [printed claims the Lean refutes](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/M5-refuted-2026.11.25.svg).
+the [printed claims the Lean refutes](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/M5-refuted-2026.11.25.svg),
+and [the tactics it is written in](https://scottcochran.github.io/riemann-masullo-diagrams/diagrams/T1-tactics-2026.11.25.svg).
 
-- **[TOPAK](https://scottcochran.github.io/TOPAK/)**: fifty-eight posters of the TOPAK architecture, drawn from
-its decision records, specs and checkpoints. They show the [roles](https://scottcochran.github.io/TOPAK/diagrams/topak/A1-roles-map-2026.10.05.svg),
+- **[TOPAK](https://scottcochran.github.io/TOPAK/)**: eighty-five posters of the TOPAK architecture, drawn from
+its decision records, specs, findings and checkpoints. They show the [roles](https://scottcochran.github.io/TOPAK/diagrams/topak/A1-roles-map-2026.10.05.svg),
 the [authority chain](https://scottcochran.github.io/TOPAK/diagrams/topak/B1-authority-chain-2026.10.05.svg) from intent to effect,
 the [admit pipeline](https://scottcochran.github.io/TOPAK/diagrams/topak/D1-admit-pipeline-2026.10.05.svg),
 the [trusted base](https://scottcochran.github.io/TOPAK/diagrams/topak/G1-trusted-base-2026.10.05.svg),
 [every check and proof](https://scottcochran.github.io/TOPAK/diagrams/topak/H3-verification-map-2026.10.05.svg),
+the [findings ledger](https://scottcochran.github.io/TOPAK/diagrams/topak/H12-findings-ledger-2026.10.05.svg),
 and [the premises each theorem rests on](https://scottcochran.github.io/TOPAK/diagrams/topak/G3-theorem-premise-dag-2026.10.05.svg).
 Every record, file and name in them links to its source at a pinned commit.
 
@@ -88,8 +90,8 @@ and its Lean 4 formalization in [anthropics/formal-math](https://github.com/anth
 They show the proof [section by section](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/R2-sections-2026.11.25.svg),
 [the route to the main theorems](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/R3-route-2026.11.25.svg),
 [the paper against the Lean](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/F1-paper-lean-2026.11.25.svg),
-and the paper's own [Figure 1, checked](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/F4-figure-1-2026.11.25.svg)
-arrow by arrow against the Lean.
+the paper's own [Figure 1, checked](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/F4-figure-1-2026.11.25.svg)
+arrow by arrow against the Lean, and [how the proof is written](https://scottcochran.github.io/anthropic-vp-vnp/diagrams/F11-tactics-2026.11.25.svg).
 
 - [proof-posters](https://github.com/scottcochran/riemann-diagrams/tree/main/plugins/proof-posters) is my Claude Code plugin which was used to build the posters.
 
